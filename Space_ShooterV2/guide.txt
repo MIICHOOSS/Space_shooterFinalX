@@ -1,0 +1,35 @@
+Sử dụng thư viện
+- pygame
+- division
+- json
+- path
+- random
+
+Cách thự hiện
+- pip install pygame
+- pip install division
+- pip install json
+- pip install path
+- pip install random
+
+Có xuất hình ảnh và âm thanh chân thực
+
+
+Cây thư mục
+
+Space_shooter/
+├── assets/
+│   ├── images/
+│   │   ├── backgrounds/
+│   │   ├── player/
+│   │   ├── enemies/
+│   │   ├── bullets/
+│   │   ├── powerups/
+│   │   └── explosions/
+│   ├── sounds/
+│   │   ├── music/
+│   │   ├── effects/
+│   │   └── ui/
+│   └── settings.json
+├── highscore.json
+└── space_shooter.py
